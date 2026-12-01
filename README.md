@@ -11,6 +11,7 @@ Published at:  [DIE ZEIT](https://www.zeit.de/autoren/J/Oliver-_Jessner/index)
 - 🤴🏼 [OpenEmperor](https://github.com/oliverjessner/OpenEmperor) - Recompilation of Emperor: Rise of the Middle Kingdom
 
 ## Nativ Desktop Apps
+- ⚓️ [CloutDock](https://oliverjessner.at/cloutdock/) - Your followers. In your menu bar.
 - 🍍 [PineFetch](https://oliverjessner.at/pinefetch/) - Download videos, captions, and transcripts from across the web.
 - 🖼️ [BulkPixel](https://oliverjessner.at/bulkpixel/) - Convert more. Click less.
 - 💩 [NO BULLSHIT RSS](https://oliverjessner.at/no-bullshit-rss/) - RSS reader without the SaaS leash.
