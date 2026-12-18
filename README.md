@@ -34,7 +34,7 @@ Published at:  [DIE ZEIT](https://www.zeit.de/autoren/J/Oliver-_Jessner/index)
 ## Libs
 - 📞 [parse-phone-number](https://github.com/oliverjessner/parse-phone-number) - A lightweight library for parsing, validating and formatting international phone numbers.
 - 🪶 [tinyico](https://github.com/oliverjessner/tinyico) - Zero dependencies. Minimal footprint. Fast ICO processing for Node.js.
-- 🫒 [oj-designsystem](https://github.com/oliverjessner/oj-designsystem) - One family. Different products. A calm, framework-free design system.
+- 🫒 [oli-designsystem](https://github.com/oliverjessner/oli-designsystem) - One family. Different products. A calm, framework-free design system.
 - 🧩 [text2struct](https://github.com/oliverjessner/text2struct) - Convert plain text to structured formats: JSON, SQL, Markdown tables, and CSV.
 
 ## Browser Extension
