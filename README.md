@@ -17,7 +17,7 @@ Published at:  [DIE ZEIT](https://www.zeit.de/autoren/J/Oliver-_Jessner/index)
 - 🤴🏼 [OpenEmperor](https://github.com/oliverjessner/OpenEmperor) - Recompilation of Emperor: Rise of the Middle Kingdom
 
 ## SaaS / Web Apps
-- ⚡️ [SQLite Hub](https://oliverjessner.at/sqlite-hub/) - A cyberpunk inspired management app for SQLite.
+- ⚡️ [SQLite Hub](https://oliverjessner.at/sqlite-hub/) - SQLite database manager with MCP, API and CLI access.
 - 🔍 [RedactionResearch](http://oliverjessner.at/redaction-research) - When black bars aren't enough.
 - 👔 [interviewed](https://interviewed.review/) - Rate the process, not the company.
 - 🎤 [SkipTheVoice](https://oliverjessner.at/skipthevoice/) - Turn messenger voice messages into text.
